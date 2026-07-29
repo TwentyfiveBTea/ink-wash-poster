@@ -1,4 +1,4 @@
-€---
+---
 name: ink-wash-poster
 description: Generate an ink-wash editorial poster prompt and the matching bitmap image from a user's theme, sentence, object, mood, article idea, photo, content brief, poem, memory, event, place, or other creative material. Use when the user wants a quiet, spacious, tactile ink-wash poster, cover, cultural visual, or reference-photo reinterpretation with thoughtful composition, paper texture, restrained typography, and a generated image. Default to contemporary minimal editorial composition while allowing small traditional motifs when they fit the content; use an overall traditional visual language only when the user explicitly requests it.
 ---
