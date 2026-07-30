@@ -6,6 +6,15 @@
 
 它关注的不只是“水墨风滤镜”，而是纸张、墨色、留白、主体与克制排版之间的关系。默认采用当代编辑设计语言；只有当简报明确提出国风、古风、山水画或传统构图时，才会整体转向传统水墨模式。
 
+## 应用场景
+
+`ink-wash-poster` 是一个实际生成图片的 Skill，而不只是编写提示词的辅助工具。它既能根据日常想法直接创作新图，也能把用户提供的照片转化为水墨视觉，同时保留重要主体和空间关系。
+
+- **日常创作**：制作个人作品、壁纸、手账配图、诗句卡片、情绪图和视觉实验。
+- **内容与出版**：用于文章封面、公众号或社交媒体配图、电子报、ZINE、编辑开篇图和文化内容插图。
+- **宣传与活动**：用于展览、文化活动、旅行、酒店、节气企划和产品氛围传播等宣传主视觉。
+- **照片再创作**：将人物、风景、建筑、物件和旅行照片转成保留关键轮廓与辨识度的水墨画面。
+
 ## 快速了解
 
 | | |
@@ -20,14 +29,15 @@
 
 <table>
   <tr>
-    <td width="33%"><img src="examples/01-natural-language-brief.png" alt="根据自然语言提示生成的水墨海报"></td>
-    <td width="33%"><img src="examples/02-directed-text-placement.png" alt="要求在左侧添加文字的水墨海报"></td>
-    <td width="33%"><img src="examples/03-reference-image-to-ink-wash.png" alt="根据参考图片转化的水墨风格画面"></td>
+    <td width="25%"><img src="examples/01-natural-language-brief.png" alt="根据自然语言提示生成的水墨海报"></td>
+    <td width="25%"><img src="examples/02-directed-text-placement.png" alt="要求在左侧添加文字的水墨海报"></td>
+    <td width="25%"><img src="examples/03-reference-image-original.jpg" alt="转换前的雪山原始参考照片"></td>
+    <td width="25%"><img src="examples/03-reference-image-to-ink-wash.png" alt="由雪山原图转换得到的水墨画面"></td>
   </tr>
   <tr>
     <td><strong>01 · 自然语言提示</strong><br>直接描述脑海中的主题或氛围。技能会继续完成主体提炼、情绪判断、构图、纸色与墨法选择。</td>
     <td><strong>02 · 要求留字</strong><br>提供准确文字，并要求放在画面左侧。构图会主动为文字保留位置，让图像与排版从一开始就共同成立。</td>
-    <td><strong>03 · 图片转水墨风格</strong><br>上传参考照片并说明需要保留的特征。技能会维持关键轮廓或空间关系，再让边缘自然消融进墨色与纸张。</td>
+    <td colspan="2"><strong>03 · 图片转水墨风格</strong><br><strong>左侧原图 → 右侧水墨成图。</strong>右图由左侧雪山照片转换而来，保留了山脊和森林剪影的辨识度，同时让外围边缘自然消融进墨色与纸张。</td>
   </tr>
 </table>
 

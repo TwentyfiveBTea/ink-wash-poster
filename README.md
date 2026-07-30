@@ -6,6 +6,15 @@ Turn a sentence, mood, object, article idea, or reference photo into a finished 
 
 It is designed for quiet, tactile images where paper, ink, empty space, and restrained typography carry as much meaning as the subject itself. The default direction is contemporary editorial design; traditional Chinese ink-painting language is used only when the brief asks for it.
 
+## Use cases
+
+`ink-wash-poster` is an image-generation skill, not only a prompt-writing helper. It can create a new image from an everyday idea or transform a supplied photo into an ink-wash visual while preserving the parts that matter.
+
+- **Everyday creation** — personal artwork, wallpapers, journal images, poetry cards, mood pieces, and visual experiments.
+- **Content and publishing** — article covers, newsletter headers, social posts, zines, editorial openers, and cultural content illustrations.
+- **Promotion and campaigns** — key visuals for exhibitions, cultural events, travel, hospitality, seasonal campaigns, and product mood communication.
+- **Photo reinterpretation** — portraits, landscapes, architecture, objects, and travel photos converted into spacious ink-wash compositions without losing their recognizable structure.
+
 ## At a glance
 
 | | |
@@ -20,14 +29,15 @@ It is designed for quiet, tactile images where paper, ink, empty space, and rest
 
 <table>
   <tr>
-    <td width="33%"><img src="examples/01-natural-language-brief.png" alt="Ink-wash poster generated from a natural-language brief"></td>
-    <td width="33%"><img src="examples/02-directed-text-placement.png" alt="Ink-wash poster with text requested on the left"></td>
-    <td width="33%"><img src="examples/03-reference-image-to-ink-wash.png" alt="Reference image reinterpreted in an ink-wash style"></td>
+    <td width="25%"><img src="examples/01-natural-language-brief.png" alt="Ink-wash poster generated from a natural-language brief"></td>
+    <td width="25%"><img src="examples/02-directed-text-placement.png" alt="Ink-wash poster with text requested on the left"></td>
+    <td width="25%"><img src="examples/03-reference-image-original.jpg" alt="Original mountain reference photo before ink-wash transformation"></td>
+    <td width="25%"><img src="examples/03-reference-image-to-ink-wash.png" alt="Mountain reference photo transformed into an ink-wash image"></td>
   </tr>
   <tr>
     <td><strong>01 · Natural-language brief</strong><br>Describe an idea in ordinary language. The skill turns it into a subject, mood, composition, paper tone, and ink treatment.</td>
     <td><strong>02 · Directed text placement</strong><br>Supply the exact wording and ask for it on the left. The image is composed with a deliberate text area instead of treating type as an afterthought.</td>
-    <td><strong>03 · Reference image to ink wash</strong><br>Provide a photo and specify what must remain recognizable. Important shapes are preserved while the edges dissolve into ink and paper.</td>
+    <td colspan="2"><strong>03 · Reference image to ink wash</strong><br><strong>Original photo → ink-wash result.</strong> The mountain photo on the left was transformed into the image on the right. Its ridgeline and forest silhouette remain recognizable while the outer edges dissolve into ink and paper.</td>
   </tr>
 </table>
 

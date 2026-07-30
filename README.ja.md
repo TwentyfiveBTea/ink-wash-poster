@@ -6,6 +6,15 @@
 
 単に写真へ水墨風フィルターをかけるのではなく、紙、墨、余白、被写体、控えめなタイポグラフィの関係を設計します。標準は現代的なエディトリアル表現です。中国伝統絵画、古典的な山水、書などが明示された場合にのみ、画面全体を伝統水墨モードへ切り替えます。
 
+## 活用シーン
+
+`ink-wash-poster` はプロンプト作成だけでなく、実際に画像を生成するスキルです。日常のアイデアから新しい作品をつくることも、写真の重要な形を残しながら水墨表現へ変換することもできます。
+
+- **日常の制作** — 個人作品、壁紙、日記の挿絵、詩のカード、ムードビジュアル、表現実験。
+- **コンテンツと出版** — 記事カバー、ニュースレター、SNS投稿、ZINE、扉絵、文化コンテンツの挿絵。
+- **プロモーション** — 展覧会、文化イベント、旅行、宿泊施設、季節企画、商品のムード訴求に使うキービジュアル。
+- **写真の再構成** — 人物、風景、建築、物、旅の写真を、識別できる輪郭を保った水墨作品へ変換。
+
 ## 基本情報
 
 | | |
@@ -20,14 +29,15 @@
 
 <table>
   <tr>
-    <td width="33%"><img src="examples/01-natural-language-brief.png" alt="自然言語の指示から生成した水墨ポスター"></td>
-    <td width="33%"><img src="examples/02-directed-text-placement.png" alt="左側に文字を配置する指定を含む水墨ポスター"></td>
-    <td width="33%"><img src="examples/03-reference-image-to-ink-wash.png" alt="参考画像を水墨表現に再構成した作品"></td>
+    <td width="25%"><img src="examples/01-natural-language-brief.png" alt="自然言語の指示から生成した水墨ポスター"></td>
+    <td width="25%"><img src="examples/02-directed-text-placement.png" alt="左側に文字を配置する指定を含む水墨ポスター"></td>
+    <td width="25%"><img src="examples/03-reference-image-original.jpg" alt="水墨化する前の山の参考写真"></td>
+    <td width="25%"><img src="examples/03-reference-image-to-ink-wash.png" alt="山の参考写真から変換した水墨作品"></td>
   </tr>
   <tr>
     <td><strong>01 · 自然言語の指示</strong><br>テーマや空気感を普段の言葉で伝えるだけで、被写体、感情、構図、紙色、墨の表現まで展開します。</td>
     <td><strong>02 · 文字スペースの指定</strong><br>正確な文言と「左側に配置」という条件を与えると、文字を後付けせず、最初から余白と画像の関係を設計します。</td>
-    <td><strong>03 · 参考画像の水墨化</strong><br>写真と残したい特徴を渡すと、重要な形や空間関係を保ちながら、周辺を墨と紙へ自然に溶かします。</td>
+    <td colspan="2"><strong>03 · 参考画像の水墨化</strong><br><strong>左の元写真 → 右の水墨作品。</strong>右側の画像は左側の雪山写真から変換したものです。稜線と森のシルエットを識別できる状態で残しながら、外周を墨と紙へ自然に溶かしています。</td>
   </tr>
 </table>
 

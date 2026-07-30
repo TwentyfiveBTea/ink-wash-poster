@@ -6,6 +6,15 @@
 
 단순히 사진에 수묵 필터를 씌우는 것이 아니라 종이, 먹, 여백, 피사체, 절제된 타이포그래피의 관계를 설계합니다. 기본 방향은 현대적인 에디토리얼 디자인입니다. 전통 중국화, 고전 산수, 서예 또는 전통 구도를 명시한 경우에만 전체 화면을 전통 수묵 모드로 전환합니다.
 
+## 활용 장면
+
+`ink-wash-poster`는 프롬프트만 작성하는 도구가 아니라 실제 이미지를 생성하는 스킬입니다. 일상의 아이디어로 새로운 그림을 만들거나, 제공한 사진의 중요한 형태를 유지하면서 수묵 이미지로 변환할 수 있습니다.
+
+- **일상 창작** — 개인 작품, 배경화면, 다이어리 이미지, 시 카드, 무드 이미지, 시각 실험.
+- **콘텐츠와 출판** — 기사 표지, 뉴스레터 헤더, 소셜 게시물, ZINE, 에디토리얼 오프닝, 문화 콘텐츠 삽화.
+- **홍보와 캠페인** — 전시, 문화 행사, 여행, 숙박, 계절 캠페인, 제품 분위기 전달을 위한 키 비주얼.
+- **사진 재해석** — 인물, 풍경, 건축, 사물, 여행 사진을 주요 윤곽과 식별성을 유지한 수묵 작품으로 변환.
+
 ## 한눈에 보기
 
 | | |
@@ -20,14 +29,15 @@
 
 <table>
   <tr>
-    <td width="33%"><img src="examples/01-natural-language-brief.png" alt="자연어 지시로 생성한 수묵 포스터"></td>
-    <td width="33%"><img src="examples/02-directed-text-placement.png" alt="왼쪽에 문구 배치를 요청한 수묵 포스터"></td>
-    <td width="33%"><img src="examples/03-reference-image-to-ink-wash.png" alt="참고 이미지를 수묵 스타일로 재해석한 작품"></td>
+    <td width="25%"><img src="examples/01-natural-language-brief.png" alt="자연어 지시로 생성한 수묵 포스터"></td>
+    <td width="25%"><img src="examples/02-directed-text-placement.png" alt="왼쪽에 문구 배치를 요청한 수묵 포스터"></td>
+    <td width="25%"><img src="examples/03-reference-image-original.jpg" alt="수묵 변환 전의 산 원본 사진"></td>
+    <td width="25%"><img src="examples/03-reference-image-to-ink-wash.png" alt="산 원본 사진을 변환한 수묵 작품"></td>
   </tr>
   <tr>
     <td><strong>01 · 자연어 프롬프트</strong><br>평소 쓰는 말로 주제나 분위기를 설명하면 피사체, 감정, 구도, 종이색, 먹 표현으로 구체화합니다.</td>
     <td><strong>02 · 글자 공간 요청</strong><br>정확한 문구와 왼쪽 배치 조건을 주면 글자를 나중에 얹지 않고 처음부터 이미지와 여백의 관계를 함께 설계합니다.</td>
-    <td><strong>03 · 참고 이미지의 수묵화</strong><br>사진과 반드시 남길 특징을 전달하면 주요 형태와 공간 관계를 유지하면서 바깥 윤곽을 먹과 종이 속으로 자연스럽게 녹입니다.</td>
+    <td colspan="2"><strong>03 · 참고 이미지의 수묵화</strong><br><strong>왼쪽 원본 사진 → 오른쪽 수묵 결과.</strong>오른쪽 이미지는 왼쪽 설산 사진을 변환한 것으로, 산등성이와 숲의 실루엣을 알아볼 수 있게 유지하면서 바깥 가장자리를 먹과 종이 속으로 자연스럽게 녹였습니다.</td>
   </tr>
 </table>
 
